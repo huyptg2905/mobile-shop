@@ -15,7 +15,7 @@
 .product-left img {
     max-width: 100%;
     height: auto;
-    /*display: inline-block;*/
+    display: inline-block;
 }
 
 /* Cột phải: Thông tin & thông số */
